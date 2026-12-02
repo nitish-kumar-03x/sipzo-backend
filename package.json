@@ -1,0 +1,34 @@
+{
+  "name": "sipzo-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write \"src/**/*.ts\"",
+    "start": "tsx  src/server.ts",
+    "dev": "tsx watch src/server.ts"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nitish-kumar-03x/sipzo-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nitish-kumar-03x/sipzo-backend/issues"
+  },
+  "homepage": "https://github.com/nitish-kumar-03x/sipzo-backend#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
