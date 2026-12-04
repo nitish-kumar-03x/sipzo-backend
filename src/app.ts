@@ -1,12 +1,17 @@
 import express, { Application } from 'express';
+import healthRoutes from './modules/health/health.route';
 
 export class App {
   public app: Application;
   constructor() {
     this.app = express();
     this.initialiseMiddlewares();
+    this.initialiseRoutes();
   }
   initialiseMiddlewares(): void {
     this.app.use(express.json());
+  }
+  initialiseRoutes(): void {
+    this.app.use('/', healthRoutes);
   }
 }

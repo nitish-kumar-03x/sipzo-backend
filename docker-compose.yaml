@@ -1,0 +1,18 @@
+
+services:
+  api:
+    image: node:22-alpine
+    container_name: sipzo-backend
+    working_dir: /app
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    env_file:
+      - .env
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - CHOKIDAR_INTERVAL=1000
+    command: sh -c "npm install && npm run dev"
+    restart: unless-stopped
