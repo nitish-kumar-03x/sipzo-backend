@@ -1,5 +1,5 @@
 import express, { Application } from 'express';
-import healthRoutes from './modules/health/health.route';
+import { HealthRouter } from './modules/health/health.route';
 
 export class App {
   public app: Application;
@@ -12,6 +12,6 @@ export class App {
     this.app.use(express.json());
   }
   initialiseRoutes(): void {
-    this.app.use('/', healthRoutes);
+    this.app.use('/', new HealthRouter().router);
   }
 }

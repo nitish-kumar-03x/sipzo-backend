@@ -1,9 +1,14 @@
-import { Router } from 'express';
+import express, { Router } from 'express';
 import { HealthController } from './health.controller';
 
-const router = Router();
-const healthController = new HealthController();
+export class HealthRouter {
+  public router: Router;
+  constructor() {
+    this.router = express.Router();
+    this.initializeController();
+  }
 
-router.get('/', (req, res) => healthController.check(req, res));
-
-export default router;
+  initializeController(): void {
+    this.router.get('/', new HealthController().check);
+  }
+}
