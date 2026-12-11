@@ -16,3 +16,18 @@ services:
       - CHOKIDAR_INTERVAL=1000
     command: sh -c "npm install && npm run dev"
     restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0
+    container_name: sipzo-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: sipzo_dev
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+
+volumes:
+  mysql_data:

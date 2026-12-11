@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "format": "prettier --write \"src/**/*.ts\"",
     "start": "tsx src/server.ts",
     "dev": "tsx watch src/server.ts"
-    
   },
   "repository": {
     "type": "git",
@@ -21,13 +21,16 @@
   },
   "homepage": "https://github.com/nitish-kumar-03x/sipzo-backend#readme",
   "dependencies": {
+    "@prisma/adapter-mariadb": "^7.10.1",
+    "@prisma/client": "^7.10.1",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "prettier": "^3.10.1",
+    "prisma": "^7.10.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }

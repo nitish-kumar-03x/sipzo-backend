@@ -1,5 +1,5 @@
 import express, { Application } from 'express';
-import { HealthRouter } from './modules/health/health.route';
+import { HealthRouter } from './modules/health/health.route.js';
 
 export class App {
   public app: Application;

@@ -1,5 +1,5 @@
 import express, { Router } from 'express';
-import { HealthController } from './health.controller';
+import { HealthController } from './health.controller.js';
 
 export class HealthRouter {
   public router: Router;

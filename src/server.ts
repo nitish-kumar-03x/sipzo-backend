@@ -1,5 +1,5 @@
 import dotenv from 'dotenv';
-import { App } from './app';
+import { App } from './app.js';
 dotenv.config();
 
 class Server {
