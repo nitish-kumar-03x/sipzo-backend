@@ -1,8 +1,9 @@
-import { prisma } from '../../config/prisma.js';
-
 export class HealthService {
-  public async getDbTime(): Promise<Date> {
-    const [row] = await prisma.$queryRaw<{ dbTime: Date }[]>`SELECT NOW() AS dbTime`;
-    return row.dbTime;
+  public getHealthStatus(): { status: string; uptime: number; timestamp: string } {
+    return {
+      status: 'Ok',
+      uptime: process.uptime(),
+      timestamp: new Date().toISOString(),
+    };
   }
 }
