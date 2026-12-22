@@ -5,7 +5,6 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "format": "prettier --write \"src/**/*.ts\"",
     "start": "tsx src/server.ts",
     "dev": "tsx watch src/server.ts"
   },
@@ -27,7 +26,6 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
-    "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
